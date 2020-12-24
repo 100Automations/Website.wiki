@@ -1,9 +1,9 @@
 ## Introduction
-[Project Definition](Home)
+[Who](Home)
 
-[Introduction to the Project](Introduction-to-the-Project)
+[What](Introduction-to-the-Project)
 
-[Guiding Objectives](Guiding-Objectives)
+[Why](Guiding-Objectives)
 
 ## Our Team
 [Joining the Team](Joining-the-Team)
