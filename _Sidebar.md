@@ -1,9 +1,7 @@
-## Introduction
-[Who](Home)
+## Home
+[Introduction](Home)
 
-[What](Introduction-to-the-Project)
-
-[Why](Guiding-Objectives)
+[Project One Sheet](https://github.com/100Automations/Website/blob/master/100Automations_Project_One_Sheet.pdf)
 
 ## Our Team
 [Joining the Team](Joining-the-Team)
