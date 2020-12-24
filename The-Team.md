@@ -7,8 +7,7 @@ Niven Prasad and Olivia Chiong
 Camila Arias
 
 **Developers**
-Muhi-Dean Othman
-Amy Lo
+Muhi-Dean Othman and Amy Lo
 
 **Content Writer**
 Audrey Kim
