@@ -24,17 +24,17 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
+[Web Developer](https://github.com/100Automations/website/wiki/Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)
+[UI/UX Designer](https://github.com/100Automations/website/wiki/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)
+[Data Scientist](https://github.com/100Automations/website/wiki/Data-Scientist)
 
-[Copywriter](https://github.com/hackforla/website/wiki/Copywriter)
+[Copywriter](https://github.com/100Automations/website/wiki/Copywriter)
 
-[Product Manager/Owner](https://github.com/hackforla/website/wiki/Project-Manager)
+[Product Manager/Owner](https://github.com/100Automations/website/wiki/Project-Manager)
 
-[Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
+[Other Volunteer](https://github.com/100Automations/website/wiki/Other-Volunteer)
 
 ***
 
