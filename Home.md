@@ -7,14 +7,6 @@
 
 The 100 Automations project was born from the DRY (Do Not Repeat Yourself) principal of programming.
 
-### Project Goals
-- Attribute credit for high-value contributions to GitHub and general open source community
-- Publicize code to reduce repetitive work across the open source community
-- Encourage people to propose their automation ideas to developers
-- Publicize projects that utilize the automations created
-- Create guides for people to level up on creating automations
-- Make automations more usable by creating distinct and well documented repositories
-- Find and promote currently unknown automation authors
-- Knowledge transfer and growth of the overall open source Civic Tech community
+
 
 
