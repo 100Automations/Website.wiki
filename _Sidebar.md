@@ -1,7 +1,7 @@
 ## Home
 [Introduction](Home)
 
-[Project One Sheet](https://github.com/100Automations/Website/wiki/Project-Definition-&-Roadmap)
+[Project Definition & Roadmap](https://github.com/100Automations/Website/wiki/Project-Definition-&-Roadmap)
 
 ## Our Team
 [Joining the Team](Joining-the-Team)
