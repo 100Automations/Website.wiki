@@ -32,7 +32,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Copywriter](https://github.com/100Automations/website/wiki/Copywriter)
 
-[Product Manager/Owner](https://github.com/100Automations/website/wiki/Project-Manager)
+[Product Manager/Owner](https://github.com/100Automations/Website/wiki/Product-Manager-and-Owner)
 
 [Other Volunteer](https://github.com/100Automations/website/wiki/Other-Volunteer)
 
