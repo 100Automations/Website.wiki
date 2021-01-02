@@ -1,15 +1,18 @@
+## Starting Checklist
+
 1. Read the development [Readme](https://github.com/100Automations/website/blob/gh-pages/README.md) and set up your development environment.
 
-2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) and the notes on ~[security updates](https://github.com/100Automations/website/wiki/Security-Updates)~
+1. Review the project board by the type of issue you are looking for. The [Front End Coding Project Board](https://github.com/100Automations/website/projects/1?card_filter_query=label%3A%22role%3A+front+end%22) or the [Back End Coding Project Board](https://github.com/100Automations/website/projects/1?card_filter_query=label%3A%22role%3A+back-end%22). Or you can check out the entire [project board](https://github.com/100Automations/website/projects/1) here.
 
-3. Review the [Coding Project Board](https://github.com/100Automations/website/projects/1) and identify an actionable backlog item.
+1. Communicate with PM your interest in being assigned a task.
 
-4. Read about ~[WCAG 2.0 accessibility standards](https://github.com/100Automations/)~ and set up third-party tools for compliance testing.
+1. Your first commit will likely be an issue labeled good first issue. Check [the board](https://github.com/100Automations/website/projects/1?card_filter_query=label%3A%22good+first+issue%22) for those issues. Don't worry if you don't see anything now, we are working on it.
 
-5. Communicate with PM your interest in being assigned a task.
+## Additional Reading
 
-6. Review the ~[Project Terminology](https://github.com/100Automations/website/wiki/Project-Terminology)~.
+1. Read about [WCAG 2.0 accessibility standards](https://github.com/100Automations/website/wiki/ADA-Guide) and set up third-party tools for compliance testing.
 
-7. Your first commit will likely be to update a project card. Familiarize yourself with the ~[Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file)~.
+1. Review notes on [security updates](https://github.com/100Automations/website/wiki/Security-Updates).
 
-8. Read through ~[Hack for LA Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture)~ and come up with questions 1) it does not answer immediately and 2) as you begin work. Supply all feedback in ~[Issue 529](https://github.com/hackforla/website/issues/529)~. 
+1. [Site architecture document](https://github.com/100Automations/website/issues/) is coming soon.
+
