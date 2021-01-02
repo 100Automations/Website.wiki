@@ -5,16 +5,16 @@ Welcome to the 100 Automations website development team! This guide will help ge
 ***
 
 ### Let's go!
-If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
+If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
+1. Read [Introduction to the Project](https://github.com/100Automations/Website/wiki) if you haven't already read it.  
+1. Fill in our [volunteer interest form](https://forms.gle/2jg92cts7yJ6UrCJA).
 1. Join the [#100automations](https://hackforla.slack.com/archives/C018S5TCQE7) Slack channel and introduce yourself.
-2. Slack our PM [Niven](https://hackforla.slack.com/team/U015R4RTDJA) with your Gmail address.
-3. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1O5ACGgsDYiPTjbIkMKEdP5sa069BaYa4).
-4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1nc1mmRAVwbn8TqM-Jb6sgSPD4xadbItt8fq3irEg274/edit#gid=0) and inform Niven after you have done so.
-5. Read [Introduction to the Project](https://github.com/100Automations/Website/wiki).  
-6. Review [how we set up Kanban boards deck](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5e46fb07f1_0_1).
-7. Review our [project board](https://github.com/100Automations/Website/projects/1).
-8. Attend our weekly meetings on Wednesdays at 4:30 PM PST and Saturdays at 2:00 PM PST via [Zoom](https://us02web.zoom.us/j/89971049645?pwd=NzFJK3NIV0JCT2dCbVF2dWZtTHhsUT09).
+1. Slack our PM [Olivia](https://hackforla.slack.com/team/U01GJC7VC6L) with your Gmail address.
+1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1O5ACGgsDYiPTjbIkMKEdP5sa069BaYa4).
+1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1nc1mmRAVwbn8TqM-Jb6sgSPD4xadbItt8fq3irEg274/edit#gid=0) and inform Olivia after you have done so.
+1. Review the [Glossary](https://github.com/100Automations/Website/wiki/Glossary).
+1. Attend our weekly meetings on Wednesdays at 4:30 PM PST and Saturdays at 2:00 PM PST via [Zoom](https://us02web.zoom.us/j/89971049645?pwd=NzFJK3NIV0JCT2dCbVF2dWZtTHhsUT09).
 
 
 ***
