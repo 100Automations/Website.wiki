@@ -9,8 +9,8 @@ List of Guides
 - Guide 5 - Where Do I Start? [How to come up with and evaluate ideas for automation.]
 - Guide 6 - Submission Criteria for 100 Automations 
 - Guide 7 - Guide to Ideating 
-
 - Non developer's guide to writing an automation proposal
 - How to get a peer review at 100 automations
 - How to publicize your automation
 - Putting in place clear quality control for code
+- Guide for all automation owners that tells them how to own an automation and how to update the needs
