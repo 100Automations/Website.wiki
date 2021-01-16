@@ -8,7 +8,7 @@ Welcome to the 100 Automations website development team! This guide will help ge
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://github.com/100Automations/Website/wiki) if you haven't already read it.  
-1. Fill in our [volunteer interest form](https://forms.gle/2jg92cts7yJ6UrCJA).
+1. Fill in our [volunteer interest form](https://docs.google.com/forms/d/e/1FAIpQLSfU1212XbcKsmjUL73YIZs1zu8_8eCB9VzBOG56qzoDWIfROw/viewform).
 1. Join the [#100automations](https://hackforla.slack.com/archives/C018S5TCQE7) Slack channel and introduce yourself.
 1. Slack our PM [Olivia](https://hackforla.slack.com/team/U01GJC7VC6L) with your Gmail address.
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1O5ACGgsDYiPTjbIkMKEdP5sa069BaYa4).
