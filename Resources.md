@@ -16,5 +16,5 @@ List of Guides
 - Guide for all automation owners that tells them how to own an automation and how to update the needs
 
 Meta Guides:
-- [Guide Template]
+- [Guide Template](https://github.com/100Automations/Website/wiki/Guide-Template)
 
