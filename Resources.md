@@ -14,3 +14,7 @@ List of Guides
 - How to publicize your automation
 - Putting in place clear quality control for code
 - Guide for all automation owners that tells them how to own an automation and how to update the needs
+
+Meta Guides:
+- Guide Template
+
