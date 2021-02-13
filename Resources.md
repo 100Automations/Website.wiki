@@ -1,6 +1,6 @@
 - List of project links go here
 - [Personas, User Stories, Journeys](https://github.com/100Automations/Website/wiki/Personas-User-Stories-Journeys)
-- [Site Architecture](site-architecture)
+- [Site Architecture](Site-Architecture)
 
 List of Guides
 - Guide 1 - Creating a Good Read.me for your Automation
