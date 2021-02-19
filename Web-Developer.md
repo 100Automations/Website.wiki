@@ -14,5 +14,5 @@
 
 1. Review notes on [security updates](https://github.com/100Automations/website/wiki/Security-Updates).
 
-1. [Site architecture document](https://github.com/100Automations/website/issues/) is coming soon.
+1. [Site architecture document]() is coming soon.
 
