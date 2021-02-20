@@ -4,7 +4,7 @@ Our project team consists of
 Niven Prasad and Olivia Chiong
 
 **UI/UX Designer**
-Camila Arias
+Camila Arias and Susan Tang
 
 **Developers**
 Muhi-Dean Othman
