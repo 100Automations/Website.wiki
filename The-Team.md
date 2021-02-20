@@ -9,7 +9,8 @@ Camila Arias
 **Developers**
 Muhi-Dean Othman
 
-**Content Writer**
-Audrey Kim
+**Cross-Functional Specialist**
+Jason Brown
 
 **Content Writer**
+Audrey Kim
