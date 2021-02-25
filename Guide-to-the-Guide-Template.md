@@ -1,6 +1,6 @@
 ---
-title: Guide Template
-description: a Guide to formatting a guide
+title: Guide to the Template
+description: a meta-guide to formatting a guide
 status: in progress
 display: true
 ---
