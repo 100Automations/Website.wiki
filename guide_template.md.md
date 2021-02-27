@@ -51,3 +51,5 @@ This concludes the content of the guide. There's a standard footer below. Being 
 
 To propose/submit changes, please [edit](https://github.com/ADDRESS_OF_YOUR_GUIDE) the markdown file for this guide 
 ```
+
+For an example of how this template works, see the [Guide to the Guide Template](https://github.com/100Automations/Website/wiki/Guide-to-the-Guide-Template)
