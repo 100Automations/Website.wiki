@@ -49,7 +49,7 @@ If so, make judicious use of paragraph breaks, and try to keep your sentences cl
 - You get the idea
 
 
-This concludes the content of the guide. There's a standard footer below. Being standard, you'll want to keep that bit, but changing the link accordingly.
+This concludes the content of the guide. There's a standard footer below. Being standard, you'll want to keep that bit, but change the link accordingly.
 
 
 ---
