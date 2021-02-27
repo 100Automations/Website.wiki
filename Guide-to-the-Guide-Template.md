@@ -5,8 +5,8 @@ This line could be a short description of the guide's intent, perhaps with a few
 
 _Optional:_ If your guide is long and/or contains several sections, make a linked table of contents. When you change these links for your guide, note that the link and the name must match
 - [Heading Hierarchy](#headings)
-- [Header](#header)
-- [Structure](#structure)
+- [Verbose Example](#verbose)
+- [Resources](#resources)
 
 _Style suggestion:_ Two line breaks in the source before a new section makes it easier to scan when editing the raw markdown.
 
