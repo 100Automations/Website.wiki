@@ -12,7 +12,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Join the [#100automations](https://hackforla.slack.com/archives/C018S5TCQE7) Slack channel and introduce yourself.
 1. Slack our PMs [Niven](https://hackforla.slack.com/team/U015R4RTDJA) or [Olivia](https://hackforla.slack.com/team/U01GJC7VC6L) with your Gmail address.
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1O5ACGgsDYiPTjbIkMKEdP5sa069BaYa4).
-1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1nc1mmRAVwbn8TqM-Jb6sgSPD4xadbItt8fq3irEg274/edit#gid=0) and inform Olivia after you have done so.
+1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1nc1mmRAVwbn8TqM-Jb6sgSPD4xadbItt8fq3irEg274/edit#gid=0) and inform Niven or Olivia after you have done so.
 1. Review the [Glossary](https://github.com/100Automations/Website/wiki/Glossary).
 1. Attend our weekly meetings on Wednesdays at 4:30 PM PST and Saturdays at 2:00 PM PST via Zoom.
 
