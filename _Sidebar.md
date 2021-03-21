@@ -9,7 +9,8 @@
 [The Team](The-Team)
 
 ## Information
-[Site Architecture](https://github.com/100Automations/Website/wiki/Site-Architecture#100-automations-architecture)
+[Site Architecture](https://github.com/100Automations/Website/wiki/Site-Architecture#100-automations-architecture)'
+
 [Resources](Resources)
 
 [Glossary](Glossary)
