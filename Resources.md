@@ -9,13 +9,13 @@
   - [figma a11y plugin](https://www.figma.com/community/plugin/733159460536249875/A11y---Color-Contrast-Checker)
 - Issue: [Create a favicon for 100 Automations](https://github.com/100Automations/Website/issues/100)
   - [How to design a favicon](https://www.creativebloq.com/illustrator/create-perfect-favicon-12112760)
-
+- video tutorial: [how to make a Screenshot ](https://drive.google.com/file/d/1-ZLzmbP6mdtdFxhyzu_CyrBcsBnsZONv/view?usp=sharing)
 ## Specific to this project
 
 - List of project links go here
 - [Personas, User Stories, Journeys](https://github.com/100Automations/Website/wiki/Personas-User-Stories-Journeys)
 - [Site Architecture](Site-Architecture)
-- [Screenshot Tutorial](https://drive.google.com/file/d/1-ZLzmbP6mdtdFxhyzu_CyrBcsBnsZONv/view?usp=sharing)
+
 
 List of Guides
 - Creating a Good Read.me for your Automation
