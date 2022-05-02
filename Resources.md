@@ -2,14 +2,6 @@
 
 ## General Resources
 ### Designer Resources
-Decide what accessibility testing tool we are going to use 100Automations/Website#420
-Which accessibility testing tool should you use?
-Spreadsheet used by the people doing an accessibility audit
-check fonts and contrast for ADA  100Automations/Website#265
-figma a11y plugin
-Create a favicon for 100 Automations 100Automations/Website#100
-How to design a favicon
-
 - [100 Automations](https://github.com/100automations/website)
   - Issue: [Decide what accessibility testing tool we are going to use](https://github.com/100Automations/Website/issues/420)
      - Medium Article: [Which accessibility testing tool should you use?](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a)
