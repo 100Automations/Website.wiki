@@ -2,13 +2,21 @@
 
 ## General Resources
 ### Designer Resources
+Decide what accessibility testing tool we are going to use 100Automations/Website#420
+Which accessibility testing tool should you use?
+Spreadsheet used by the people doing an accessibility audit
+check fonts and contrast for ADA  100Automations/Website#265
+figma a11y plugin
+Create a favicon for 100 Automations 100Automations/Website#100
+How to design a favicon
+
 - [100 Automations](https://github.com/100automations/website)
-  - https://github.com/100Automations/Website/issues/420
-     - [Which accessibility testing tool should you use?](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a)
+  - Issue: [Decide what accessibility testing tool we are going to use](https://github.com/100Automations/Website/issues/420)
+     - Medium Article: [Which accessibility testing tool should you use?](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a)
      - [Spreadsheet used by the people doing an accessibility audit](https://docs.google.com/spreadsheets/d/1D3ImG4TwDG-M7QZepoOaajCRWAVAIBGV_7T4KAWhgSY/edit#gid=0)
-  - https://github.com/100Automations/Website/issues/265
+  - Issue: [check fonts and contrast for ADA](https://github.com/100Automations/Website/issues/265)
      - [figma a11y plugin](https://www.figma.com/community/plugin/733159460536249875/A11y---Color-Contrast-Checker)
-  - https://github.com/100Automations/Website/issues/100
+  - Issue: [Create a favicon for 100 Automations](https://github.com/100Automations/Website/issues/100)
     - [How to design a favicon](https://www.creativebloq.com/illustrator/create-perfect-favicon-12112760)
 
 ## Specific to this project
