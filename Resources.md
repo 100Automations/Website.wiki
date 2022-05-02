@@ -1,3 +1,18 @@
+# Resoures
+
+## General Resources
+### Designer Resources
+- [100 Automations](https://github.com/100automations/website)
+  - https://github.com/100Automations/Website/issues/420
+     - [Which accessibility testing tool should you use?](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a)
+     - [Spreadsheet used by the people doing an accessibility audit](https://docs.google.com/spreadsheets/d/1D3ImG4TwDG-M7QZepoOaajCRWAVAIBGV_7T4KAWhgSY/edit#gid=0)
+  - https://github.com/100Automations/Website/issues/265
+     - [figma a11y plugin](https://www.figma.com/community/plugin/733159460536249875/A11y---Color-Contrast-Checker)
+  - https://github.com/100Automations/Website/issues/100
+    - [How to design a favicon](https://www.creativebloq.com/illustrator/create-perfect-favicon-12112760)
+
+## Specific to this project
+
 - List of project links go here
 - [Personas, User Stories, Journeys](https://github.com/100Automations/Website/wiki/Personas-User-Stories-Journeys)
 - [Site Architecture](Site-Architecture)
