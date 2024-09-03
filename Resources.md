@@ -16,8 +16,16 @@
 - [Personas, User Stories, Journeys](https://github.com/100Automations/Website/wiki/Personas-User-Stories-Journeys)
 - [Site Architecture](Site-Architecture)
 
+### Marketing Materials
 
-List of Guides
+- [Project One-sheet](https://docs.google.com/document/d/1Bk2uMaSdiZTKu9c-BMXSsC-Gk-ohK_NcmodQRvrgjTU/edit)
+- [Twitter Page](https://twitter.com/100automations)
+- [Facebook Page](https://www.facebook.com/100Automations)
+- [Instagram Page](https://www.instagram.com/100automations/?hl=en)
+- [Youtube Channel](https://www.youtube.com/channel/UCS_BOwZ5Hj3pGHN0gmx4gAA/?guided_help_flow=5)
+- [Social Media Posts and Previews, and Memes and Folder](https://drive.google.com/drive/folders/10vaCzqqoAGc6STIlYEKUZ_6y9nTjSF-n?usp=sharing)
+
+### List of Guides
 - Creating a Good Read.me for your Automation
 - Preparing Your Automation for Publication
 - Writing About Your Automation
