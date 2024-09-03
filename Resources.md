@@ -25,6 +25,13 @@
 - [Youtube Channel](https://www.youtube.com/channel/UCS_BOwZ5Hj3pGHN0gmx4gAA/?guided_help_flow=5)
 - [Social Media Posts and Previews, and Memes and Folder](https://drive.google.com/drive/folders/10vaCzqqoAGc6STIlYEKUZ_6y9nTjSF-n?usp=sharing)
 
+### Development Resources
+
+- [Figma Board](https://www.figma.com/file/zGyhV8Z6sLohatYAnFoxQm/100Automations-Project-Board?node-id=0%3A1)
+- [Miro Board](https://miro.com/app/board/o9J_lZziQ3g=/)
+- [Site Architecture Documentation](https://100automations.github.io/Architecture/)
+- [New Google Shared Drive](https://drive.google.com/drive/folders/1aqnB0PGT6iMgXtp-d8WHN7COzYsbUpTp?usp=sharing)
+
 ### List of Guides
 - Creating a Good Read.me for your Automation
 - Preparing Your Automation for Publication
