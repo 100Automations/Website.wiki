@@ -11,6 +11,9 @@ _100 Automations is a project that showcases Hack for LA automations and microse
 * Find and promote currently unknown automation authors
 * Knowledge transfer and growth of the overall open source Civic Tech community
 
+### Audience
+[100 Automations: Personas, User Stories and Journeys](https://docs.google.com/spreadsheets/d/1XjkRzfoQvgHuhSA_1ftW6lHvVY34DzgOb9aOcZXCJ0k) Spreadsheet
+
 ## Six-Month Roadmap
 
 ### Build
